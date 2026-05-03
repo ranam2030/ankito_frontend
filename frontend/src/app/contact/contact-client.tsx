@@ -29,7 +29,7 @@ export default function ContactPage() {
             className="display"
             style={{ fontSize: "clamp(36px, 5vw, 60px)", fontWeight: 500, lineHeight: 1.04, marginBottom: 12 }}
           >
-            We'd love to hear from you.
+            We&apos;d love to hear from you.
           </h1>
           <p style={{ fontSize: 15, color: "#5a4f3a", marginBottom: 48, lineHeight: 1.7 }}>
             Questions about an order, a product, or just want to say hello? We respond within one working day
@@ -55,7 +55,7 @@ export default function ContactPage() {
                 Message sent
               </h2>
               <p style={{ fontSize: 15, color: "#404d24" }}>
-                We'll get back to you at <strong>{form.email}</strong> within one working day.
+                We&apos;ll get back to you at <strong>{form.email}</strong> within one working day.
               </p>
             </div>
           ) : (

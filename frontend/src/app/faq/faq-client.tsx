@@ -100,7 +100,7 @@ export default function FaqClient() {
             Frequently asked questions.
           </h1>
           <p style={{ fontSize: 15, color: "#5a4f3a", marginBottom: 56, lineHeight: 1.7 }}>
-            Can't find what you're looking for?{" "}
+            Can&apos;t find what you&apos;re looking for?{" "}
             <a href="/contact" className="text-bamboo-600 underline">
               Get in touch
             </a>

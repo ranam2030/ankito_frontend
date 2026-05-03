@@ -53,10 +53,10 @@ export default function SustainabilityPage() {
             className="display"
             style={{ fontSize: "clamp(40px, 5.5vw, 68px)", fontWeight: 500, lineHeight: 1.02, marginBottom: 28 }}
           >
-            Making things that don't cost the earth.
+            Making things that don&apos;t cost the earth.
           </h1>
           <p style={{ fontSize: 18, lineHeight: 1.75, color: "#c8d2a8", maxWidth: 640 }}>
-            Bamboo has always been Bangladesh's most democratic material — cheap, fast, strong, and everywhere.
+            Bamboo has always been Bangladesh&apos;s most democratic material — cheap, fast, strong, and everywhere.
             We want to keep it that way, while making sure the people who shape it are paid and honoured for
             their skill.
           </p>
@@ -131,7 +131,7 @@ export default function SustainabilityPage() {
             Every purchase is a vote for slow craft.
           </h2>
           <p style={{ fontSize: 15, color: "#5a4f3a", marginBottom: 32 }}>
-            When you buy an Ankito piece, you're directly funding an artisan's livelihood and helping keep bamboo
+            When you buy an Ankito piece, you&apos;re directly funding an artisan&apos;s livelihood and helping keep bamboo
             craft alive in Bangladesh.
           </p>
           <Link href="/shop" className="btn btn-primary btn-lg">

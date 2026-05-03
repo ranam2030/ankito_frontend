@@ -19,7 +19,7 @@ export default function ReturnsPage() {
             Returns & repairs.
           </h1>
           <p style={{ fontSize: 15, color: "#5a4f3a", marginBottom: 56, lineHeight: 1.7 }}>
-            We make things to last. When they don't, we fix them.
+            We make things to last. When they don&apos;t, we fix them.
           </p>
 
           {[
